@@ -1,0 +1,9 @@
+[project]
+name = "la-nona-mercedes"
+version = "0.1.0"
+description = "Sistema de ventas de La Nona Mercedes - Trabajo final de Programación II"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "pytest>=9.2.0",
+]
